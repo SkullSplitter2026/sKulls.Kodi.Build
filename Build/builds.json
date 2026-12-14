@@ -1,11 +1,11 @@
 {
  "name": "[COLOR indianred][B]sKulls[/B][/COLOR] [COLOR gold][B]Kodi[/B][/COLOR] [COLOR indianred][B]Wizard[/B][/COLOR]",
- "updated": "2026-10-12 01:05",
+ "updated": "2026-12-14 23:12",
  "wizard": {
-  "version": "1.0.38",
-  "zip": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/repo/zips/plugin.program.skullskodiwizard/plugin.program.skullskodiwizard-1.0.38.zip",
-  "sha256": "f4024503103bbbfc0d04aa36c767c00cde5bcecae147c8cdb30bcfeb2e2a5c10",
-  "size": 4296335,
+  "version": "1.0.43",
+  "zip": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/repo/zips/plugin.program.skullskodiwizard/plugin.program.skullskodiwizard-1.0.43.zip",
+  "sha256": "3f14d3fb35c2b663dded091beb712ceaecc2d3da591cc1da4ee7326c653ba5e8",
+  "size": 4861438,
   "news": "Komplett neuer Wizard !!!!"
  },
  "builds": [
@@ -17,16 +17,16 @@
    "description": "Skin: Arctic: Zephyr (martian) · 154 Addons",
    "changelog": "",
    "zip": "https://github.com/SkullSplitter2026/sKulls.Kodi.Build/releases/download/plugin.program.skullskodiwizard-builds/skulls-kodi-build-private-1.10.zip",
-   "sha256": "9c65c8790e4fa62ea2f517657c4e0bc75f6db2ea55d15e46c3421593ad20ae5a",
-   "size": 524122607,
-   "built": "2026-10-11 21:27",
-   "addons": 150,
+   "sha256": "3e42ed5a2547e55362bd842dcbee0d45e9e807c8deac187e4f50a1ecb6343a1f",
+   "size": 524008539,
+   "built": "2026-12-13 18:51",
+   "addons": 153,
    "manifest": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/Build/skulls-kodi-build-private-1.10.json",
    "icon": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-private-icon.png",
    "fanart": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-private-fanart.jpg",
    "downloads": 1,
    "requirements": {
-    "free": 1754
+    "free": 1753
    },
    "repositories": [
     {
@@ -144,6 +144,7 @@
     "inputstream.adaptive",
     "inputstream.ffmpegdirect",
     "inputstream.rtmp",
+    "peripheral.joystick",
     "pvr.iptvsimple",
     "pvr.stalker"
    ],
@@ -152,23 +153,25 @@
    ],
    "gui": {
     "zip": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/Build/skulls-kodi-build-private-1.10-gui.zip",
-    "sha256": "826b822ddb23bd68314c6e287afd1f8c370072007b767f79fe7b3690fa7c0cce",
-    "size": 11287
-   }
+    "sha256": "25803c41074a1721f299e44cfbe9e4fda211e553fce787eb0b4360fa750e798f",
+    "size": 11291
+   },
+   "page": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-private-page.html",
+   "page_qr": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-private-page-qr.png"
   },
   {
    "id": "skulls-kodi-build",
    "name": "[COLOR indianred][B]sKulls[/B][/COLOR] [COLOR gold][B]Kodi[/B][/COLOR] [COLOR indianred][B]Build[/B][/COLOR]",
-   "version": "1.3.7",
+   "version": "1.3.9",
    "kodi": "21",
    "description": "[COLOR indianred][B]sKulls[/B][/COLOR] [COLOR gold][B]Kodi[/B][/COLOR] [COLOR indianred][B]Build[/B][/COLOR]",
-   "changelog": "- Neu: inputstream.adaptive, inputstream.ffmpegdirect, inputstream.rtmp, pvr.iptvsimple, pvr.stalker, sKulls Stalker Client Mod 1.8.0 und 1 weitere\n- Aktualisiert: Arctic: Zephyr (martian) 3.20.2 > 3.20.3, ResolveURL 5.1.210 > 5.1.211, SportHD 0.1.90.1 > 0.1.91, xStream 2026.10.03 > 2026.10.10\n- Entfernt: Account Viewer, acctviewer, Skin Variables\n- Für Kodi 22 (vorher 21)",
-   "zip": "https://github.com/SkullSplitter2026/sKulls.Kodi.Build/releases/download/plugin.program.skullskodiwizard-builds/skulls-kodi-build-1.3.7.zip",
-   "sha256": "a754650b99913a90cd56bb6cdbac8da78d885257a4b9bce0c735d5611fbc78ab",
-   "size": 427250640,
-   "built": "2026-10-12 00:59",
-   "addons": 149,
-   "manifest": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/Build/skulls-kodi-build-1.3.7.json",
+   "changelog": "•  Neu: inputstream.adaptive, inputstream.ffmpegdirect, inputstream.rtmp, pvr.iptvsimple, pvr.stalker, sKulls Stalker Client Mod 1.8.0 und 1 weitere\n•  Aktualisiert: Arctic: Zephyr (martian) 3.20.2 > 3.20.3, ResolveURL 5.1.210 > 5.1.211, SportHD 0.1.90.1 > 0.1.91, xStream 2026.10.03 > 2026.10.10\n•  Entfernt: Account Viewer, acctviewer, Skin Variables\n•  Für Kodi 22 (vorher 21)",
+   "zip": "https://github.com/SkullSplitter2026/sKulls.Kodi.Build/releases/download/plugin.program.skullskodiwizard-builds/skulls-kodi-build-1.3.9.zip",
+   "sha256": "c89bbe1a6cf464872cc4aa6a31829004f76cce2adb23b8a33e4355817010e9be",
+   "size": 427509388,
+   "built": "2026-12-13 18:53",
+   "addons": 153,
+   "manifest": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/Build/skulls-kodi-build-1.3.9.json",
    "icon": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-icon.png",
    "fanart": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-fanart.jpg",
    "badge": "empfohlen",
@@ -297,6 +300,7 @@
     "inputstream.adaptive",
     "inputstream.ffmpegdirect",
     "inputstream.rtmp",
+    "peripheral.joystick",
     "pvr.iptvsimple",
     "pvr.stalker"
    ],
@@ -305,19 +309,21 @@
    ],
    "previous": [
     {
-     "version": "1.3.5",
-     "zip": "https://github.com/SkullSplitter2026/sKulls.Kodi.Build/releases/download/plugin.program.skullskodiwizard-builds/skulls-kodi-build-1.3.5.zip",
-     "sha256": "db18e0fd0ad2afee54aff250d7fbc02e5143bedf9746933a6192a46b2676f0c1",
-     "size": 427250643
+     "version": "1.3.7",
+     "zip": "https://github.com/SkullSplitter2026/sKulls.Kodi.Build/releases/download/plugin.program.skullskodiwizard-builds/skulls-kodi-build-1.3.7.zip",
+     "sha256": "a754650b99913a90cd56bb6cdbac8da78d885257a4b9bce0c735d5611fbc78ab",
+     "size": 427250640
     }
-   ]
+   ],
+   "page": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-page.html",
+   "page_qr": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/wizard/skulls-kodi-build-page-qr.png"
   }
  ],
  "repo": {
   "id": "repository.skulls",
-  "version": "2.1.6",
-  "zip": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/repo/repository.skulls-2.1.6.zip",
-  "sha256": "695f0a043a5e9b9e9c8d551a3206f52cbf1e78fd64f7f95dca904c6b678c9410",
-  "size": 3091496
+  "version": "2.1.10",
+  "zip": "https://skullsplitter2026.github.io/sKulls.Kodi.Build/repo/repository.skulls-2.1.10.zip",
+  "sha256": "42b281b9baf507df67afa7bbde9e3ad39aa70600ec5ba07924f5ac7fddd7010d",
+  "size": 3091484
  }
 }

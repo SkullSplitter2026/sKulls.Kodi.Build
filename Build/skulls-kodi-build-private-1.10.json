@@ -4,12 +4,12 @@
  "name": "sKulls Kodi Build Private",
  "version": "1.10",
  "kodi": "21",
- "built": "2026-10-11 21:27",
+ "built": "2026-12-13 18:51",
  "wizard": "plugin.program.skullskodiwizard",
- "wizard_version": "1.0.33",
+ "wizard_version": "1.0.43",
  "skin": "skin.arctic.zephyr.martian",
- "files": 19382,
- "size": 1051628161,
+ "files": 19381,
+ "size": 1051232573,
  "addons": [
   {
    "id": "service.subtitles.a4ksubtitles",
@@ -52,6 +52,14 @@
    "version": "21.1.7",
    "provider": "MICLIER/A",
    "type": "Plugin"
+  },
+  {
+   "id": "metadata.common.allmusic.com",
+   "name": "AllMusic Scraper Library",
+   "version": "3.2.2",
+   "provider": "Team Kodi",
+   "type": "Scraper",
+   "added": true
   },
   {
    "id": "skin.arctic.zephyr.martian",
@@ -532,6 +540,14 @@
    "type": "Scraper"
   },
   {
+   "id": "metadata.common.musicbrainz.org",
+   "name": "MusicBrainz Scraper Library",
+   "version": "2.2.4",
+   "provider": "Team Kodi",
+   "type": "Scraper",
+   "added": true
+  },
+  {
    "id": "script.module.mutagen",
    "name": "Mutagen",
    "version": "1.47.0",
@@ -894,6 +910,14 @@
    "version": "1.0.11",
    "provider": "TVDB Team",
    "type": "Scraper"
+  },
+  {
+   "id": "metadata.common.theaudiodb.com",
+   "name": "TheAudioDb Scraper Library",
+   "version": "2.0.3",
+   "provider": "Team Kodi",
+   "type": "Scraper",
+   "added": true
   },
   {
    "id": "plugin.video.themoviedb.helper",
